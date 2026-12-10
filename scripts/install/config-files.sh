@@ -14,7 +14,7 @@ if [ ! -d ~/.config ]; then
 fi
 
 add_symlink .config/gh       gh
-add_symlink .config/neofetch neofetch
+add_symlink .config/fastfetch fastfetch
 add_symlink .config/rg       rg
 add_symlink .config/irb      irb
 add_symlink .gitignore       git/gitignore

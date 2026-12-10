@@ -3,7 +3,7 @@
 
 require 'date'
 
-QUIT_DATE_FILE = '/Users/joesharp/.config/neofetch/quit_date.txt'
+QUIT_DATE_FILE = File.join(__dir__, 'quit_date.txt')
 JUUL_COST = 6
 CIG_COST = 12
 delta = 0

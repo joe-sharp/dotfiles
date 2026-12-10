@@ -119,4 +119,4 @@ alias gp="git push -u origin HEAD"
 alias gcm='git checkout main || (print $fg_bold[red]This repository is still not using \"main\"!$reset_color && git checkout master)'
 
 ##### MOTD #####
-if [ "$(w -h | grep "^$(whoami) *s[^ ]* *-"|wc -l)" -eq "1" ]; then /usr/local/bin/neofetch; fi
+if [ "$(w -h | grep "^$(whoami) *s[^ ]* *-"|wc -l)" -eq "1" ]; then command -v fastfetch &> /dev/null && fastfetch; fi
