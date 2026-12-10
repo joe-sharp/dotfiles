@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 
 bash 'scripts/configure/iterm.sh'
+bash 'scripts/configure/vscode.sh'
 bash 'scripts/install/antigen.sh'
 bash 'scripts/install/brew.sh'
 bash 'scripts/install/rectangle.sh'

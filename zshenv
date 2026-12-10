@@ -4,10 +4,25 @@ export PATH=.git/safe/../../bin:$HOME/bin:/opt/local/bin:/opt/local/sbin:/usr/lo
 
 ##### ENV #####
 if [[ "$TERM_PROGRAM" == "vscode" ]]; then
-  export EDITOR="cursor --wait"
-  export VISUAL="cursor --wait"
-  alias open='cursor'
-  alias code='cursor'
+  export EDITOR="code --wait"
+  export VISUAL="code --wait"
+
+  # In VS Code's terminal, open files and folders in VS Code, but leave URLs
+  # and macOS `open` flags (e.g. `open -a Safari`) to the real `open`.
+  function open () {
+    if [[ $# -eq 0 || "$1" == -* ]]; then
+      command open "$@"
+      return
+    fi
+    local arg
+    for arg in "$@"; do
+      if [[ "$arg" =~ '^[A-Za-z][A-Za-z0-9+.-]*:' && ! -e "$arg" ]]; then
+        command open "$arg"
+      else
+        code "$arg"
+      fi
+    done
+  }
 else
   export EDITOR=/usr/bin/vim
   export VISUAL=/usr/bin/vim
