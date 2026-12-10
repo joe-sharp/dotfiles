@@ -35,3 +35,6 @@ export RUBY_DEBUG_IRB_CONSOLE=true
 
 ##### mise (installs to ~/.local/bin) #####
 export PATH=$HOME/.local/bin:$PATH
+
+##### work #####
+[ -f ~/.config/workenv ] && source ~/.config/workenv
