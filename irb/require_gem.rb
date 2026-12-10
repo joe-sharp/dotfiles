@@ -32,8 +32,10 @@ class RequireGem
 
     require gem.to_s
     puts "Required #{gem}" if ENV['RC_DEBUG']
-  rescue StandardError => e
-    raise e
+    true
+  rescue StandardError, LoadError => e
+    warn "require_gem: skipping #{gem} (#{e.message})"
+    false
   end
 end
 

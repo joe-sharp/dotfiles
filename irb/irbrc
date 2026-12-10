@@ -42,9 +42,9 @@ module JSharp
 
   # include Rails Route/Views helpers
   def self.iv
-    include ::ActionDispatch::Routing              # for named paths
-    include ::Rails.application.routes.url_helpers # for named paths
-    include ::ActionView::Helpers::UrlHelper       # for url_for
+    ::Object.include ::ActionDispatch::Routing              # for named paths
+    ::Object.include ::Rails.application.routes.url_helpers # for named paths
+    ::Object.include ::ActionView::Helpers::UrlHelper       # for url_for
     puts 'Loaded Rails Route/View helpers'
   end
 
@@ -56,21 +56,6 @@ module JSharp
     IRB.send(:easter_egg, :dancing)
   end
 end
-
-# module IRB
-#   class << self
-#     private def easter_egg_logo(type = 'UNICODE')
-#       @easter_egg_location = File.join(RG.gem_dir, RG.latest_version('irb'), 'lib', 'irb')
-#       @easter_egg_logos ||= File.read(File.join(@easter_egg_location, 'ruby_logo.aa'), encoding: 'UTF-8:UTF-8')
-#           .split(/TYPE: ([A-Z]+)\n/)[1..]
-#           .each_slice(2)
-#           .to_h
-#       RDoc::RI::Driver.new.page do |io|
-#         io.write @easter_egg_logos[type.to_s.upcase]
-#       end
-#     end
-#   end
-# end
 
 ENV['irbrc_loaded'] = 'true'
 puts "Loaded #{__FILE__}!" if ENV['RC_DEBUG']
