@@ -9,14 +9,14 @@ function add_symlink {
   fi
 }
 
-if [ ! -d ~/.config ]; then
-  mkdir ~/.config
-fi
+mkdir -p ~/.config/git
 
 add_symlink .config/gh       gh
 add_symlink .config/fastfetch fastfetch
 add_symlink .config/rg       rg
 add_symlink .config/irb      irb
+add_symlink .gitconfig       git/gitconfig
+add_symlink .config/git/personal git/personal.gitconfig
 add_symlink .gitignore       git/gitignore
 add_symlink .pryrc           pryrc
 add_symlink .vim             vim

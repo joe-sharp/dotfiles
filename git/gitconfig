@@ -11,7 +11,7 @@
 	why = blame
 [core]
 	pager = diff-so-fancy | less -FXRi
-	excludesfile = /Users/joesharp/dev/dotfiles/git/gitignore
+	excludesfile = ~/.gitignore
 [protocol]
 	version = 2
 [merge]
@@ -21,3 +21,10 @@
 	insteadOf = https://github.com/
 [pull]
 	ff = true
+[fetch]
+	prune = true
+
+# Machine-specific settings (e.g. a work identity), see git/local.example.
+# Optional, and loaded last so it overrides anything above.
+[include]
+	path = ~/.config/git/local
