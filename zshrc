@@ -73,7 +73,7 @@ antigen bundle colored-man-pages
 antigen bundle command-not-found
 antigen bundle man
 antigen bundle zsh-users/zsh-autosuggestions
-antigen bundle olets/zsh-abbr
+antigen bundle olets/zsh-abbr --branch=main
 antigen bundle MichaelAquilina/zsh-you-should-use
 antigen bundle zsh-users/zsh-syntax-highlighting
 if (( ${+TERM_PROGRAM} ));
