@@ -29,7 +29,6 @@ else
 fi
 
 export PAGER='/usr/bin/less -FX'
-export LDFLAGS="-L/opt/homebrew/opt/openssl@3/lib"
 
 export RUBY_DEBUG_IRB_CONSOLE=true
 
