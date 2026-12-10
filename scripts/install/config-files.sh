@@ -9,9 +9,9 @@ function add_symlink {
   fi
 }
 
-mkdir -p ~/.config/git ~/.config/mise
+mkdir -p ~/.config/gh ~/.config/git ~/.config/mise
 
-add_symlink .config/gh       gh
+add_symlink .config/gh/config.yml gh/config.yml
 add_symlink .config/fastfetch fastfetch
 add_symlink .config/rg       rg
 add_symlink .config/irb      irb
