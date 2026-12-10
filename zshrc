@@ -63,7 +63,7 @@ export NVM_DIR="$HOME/.nvm"
 
 ### antigen (ZSH Plugin Manager) ###
 ANTIGEN_CACHE=$HOME/.antigen/init-0${TERM_PROGRAM}.zsh
-source "/usr/local/bin/antigen.zsh"
+source "${HOMEBREW_PREFIX:-$(brew --prefix)}/share/antigen/antigen.zsh"
 antigen use oh-my-zsh
 antigen bundle arialdomartini/oh-my-git
 antigen bundle git

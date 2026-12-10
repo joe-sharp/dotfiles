@@ -19,6 +19,14 @@ else
   brew install coreutils
 fi
 
+# antigen has no command to look for, so check for the file zshrc loads
+if [ -f "$(brew --prefix)/share/antigen/antigen.zsh" ]; then
+  echo 'Already installed: antigen'
+else
+  echo 'Installing: antigen'
+  brew install antigen
+fi
+
 brew_install bat
 brew_install exercism
 brew_install fzf
