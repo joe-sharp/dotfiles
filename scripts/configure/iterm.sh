@@ -19,12 +19,26 @@ else
   cp "$FONT" ~/Library/Fonts/
 fi
 
-# The Default profile's badge uses HarryP, which can't be distributed with this
-# repo, so it has to be installed manually.
-if compgen -G "$HOME/Library/Fonts/HarryP*" > /dev/null || compgen -G "/Library/Fonts/HarryP*" > /dev/null; then
-  echo 'HarryP font is already installed...'
+# Looks a font up by name, the same way iTerm2 does
+function font_installed {
+  [ "$(osascript -l JavaScript -e "ObjC.import('AppKit'); \$.NSFont.fontWithNameSize('$1', 12).isNil()")" = false ]
+}
+
+# All profiles use SF Mono, which can't be distributed with this repo, so it has
+# to be installed manually. iTerm2 uses Menlo until it is.
+if font_installed 'SFMono-Regular'; then
+  echo 'SF Mono font is already installed...'
 else
-  echo 'Missing HarryP font, install it manually for the Default profile badge'
+  echo 'Missing the "SF Mono" font (iTerm2 will use Menlo), download it from https://developer.apple.com/fonts/'
+fi
+
+# The Default profile's badge uses Harry P (PostScript name HarryP, which is what
+# iTerm2 stores), which can't be distributed with this repo, so it has to be
+# installed manually.
+if font_installed 'HarryP'; then
+  echo 'Harry P font is already installed...'
+else
+  echo "Missing the \"Harry P\" font for the Default profile's badge, download it from https://www.dafont.com/harry-p.font"
 fi
 
 # Profiles reference /Users/Shared/iterm-backgrounds so the path is the same on
