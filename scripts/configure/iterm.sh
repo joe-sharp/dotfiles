@@ -1,11 +1,14 @@
 #!/usr/bin/env bash
 
-if defaults read com.googlecode.iterm2 PrefsCustomFolder &> /dev/null; then
-  echo 'iTerm2 appears to already be configured...'
+ITERM_PREFS="$PWD/iterm"
+if [[ "$(defaults read com.googlecode.iterm2 PrefsCustomFolder 2> /dev/null)" == "$ITERM_PREFS" &&
+      "$(defaults read com.googlecode.iterm2 LoadPrefsFromCustomFolder 2> /dev/null)" == 1 ]]; then
+  echo 'iTerm2 is already configured...'
 else
-  echo 'Configuring iTerm2...'
-  defaults write com.googlecode.iterm2 PrefsCustomFolder -string "$PWD/iterm"
+  echo "Configuring iTerm2 to load settings from $ITERM_PREFS..."
+  defaults write com.googlecode.iterm2 PrefsCustomFolder -string "$ITERM_PREFS"
   defaults write com.googlecode.iterm2 LoadPrefsFromCustomFolder -bool true
+  echo 'Restart iTerm2 to load them.'
 fi
 
 FONT='Sauce Code Pro Nerd Font Complete.ttf'
