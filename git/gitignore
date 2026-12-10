@@ -11,8 +11,6 @@ Gemfile.persona*
 .rdbgrc*
 .irb*
 .pry*
-# Like .tool-versions for ASDF, use with `next` alias
-.next-versions
 # Mac OS
 *.DS_Store
 .AppleDouble

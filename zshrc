@@ -3,8 +3,7 @@ alias dog='less -FX'
 alias lll='exa -lhgH'
 alias w3m='w3m -sixel'
 alias www='w3m'
-alias arst='asdf'
-alias next='ASDF_TOOL_VERSIONS_FILENAME=.next-versions'
+alias arst='mise'
 alias bench='/usr/bin/time -l'
 alias ding='afplay /System/Library/Sounds/Glass.aiff'
 alias gin='gein'
@@ -90,8 +89,10 @@ antigen apply
 ### iTerm2 Shell Integrations ###
 test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
 
-### ASDF ###
-#[ -f ~/.asdf/asdf.sh ] && source ~/.asdf/asdf.sh
+### mise ###
+command -v mise &> /dev/null && eval "$(mise activate zsh)"
+
+### Completions ###
 autoload -Uz compinit && compinit
 
 ### FZF ###

@@ -33,5 +33,5 @@ export LDFLAGS="-L/opt/homebrew/opt/openssl@3/lib"
 
 export RUBY_DEBUG_IRB_CONSOLE=true
 
-##### ASDF #####
-export ASDF_DATA_DIR='/Users/joesharp/.asdf'
+##### mise (installs to ~/.local/bin) #####
+export PATH=$HOME/.local/bin:$PATH
