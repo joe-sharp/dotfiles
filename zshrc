@@ -107,11 +107,6 @@ export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
 [ -f ~/.config/workrc ] && source ~/.config/workrc
 
 ##### Override Antigen Plugin Aliases #####
-
-### diff ###
-unalias diff
-function diff () { /usr/bin/diff -U 3 $@ }
-
 ### git ###
 alias gba="$HOME/bin/gba"
 alias gstd="$HOME/bin/gstd"
