@@ -4,32 +4,34 @@
 <dict>
 	<key>AlternateMouseScroll</key>
 	<true/>
+	<key>ClaudeCodeTriggersInstalled</key>
+	<true/>
 	<key>CodeReviewSavedPrompts</key>
 	<data>
-	W3sidGV4dCI6IlJldmlldyB0aGUgcGVuZGluZyBjaGFuZ2VzIGluIHRoaXMgcmVwby4g
-	RmxhZyBpc3N1ZXMgYSBjYXJlZnVsIG1haW50YWluZXIgd291bGQgYmxvY2sgb24gYmVm
-	b3JlIG1lcmdlLCBpbiByb3VnaGx5IHRoaXMgb3JkZXI6XG4gIDEuIENvcnJlY3RuZXNz
-	IOKAlCBsb2dpYyBlcnJvcnMsIGJyb2tlbiBpbnZhcmlhbnRzLCBtaXNzZWQgZWRnZSBj
-	YXNlcywgb2ZmLWJ5LW9uZSwgcmFjZXMsIGxpZmV0aW1lXC9tZW1vcnkgYnVncywgZXJy
-	b3IgcGF0aHMgdGhhdCBzd2FsbG93IGZhaWx1cmVzLlxuICAyLiBTZWN1cml0eSDigJQg
-	aW5qZWN0aW9uLCBhdXRoblwvYXV0aHogbWlzdGFrZXMsIHNlY3JldCBoYW5kbGluZywg
-	dW5zYWZlIGRlc2VyaWFsaXphdGlvbiwgdW5zYWZlIGRlZmF1bHRzLCBUT0NUT1UuXG4g
-	IDMuIFJlbGlhYmlsaXR5ICYgcGVyZm9ybWFuY2Ug4oCUIGJsb2NraW5nIHRoZSB3cm9u
-	ZyB0aHJlYWQsIHVuYm91bmRlZCByZXNvdXJjZSB1c2UsIGFjY2lkZW50YWwgTyhOwrIp
-	LCByZXRyaWVzIHdpdGhvdXQgYmFja29mZiwgc2lsZW50IGZhaWx1cmUgcGF0aHMuXG4g
-	IDQuIENvbnRyYWN0IHJpc2sg4oCUIGJlaGF2aW9yIGNoYW5nZXMgY2FsbGVycyByZWx5
-	IG9uLCBzaWxlbnRseSBjaGFuZ2VkIGRlZmF1bHRzLCBicm9rZW4gYmFja3dhcmQgY29t
-	cGF0aWJpbGl0eSwgbWlzc2luZyBtaWdyYXRpb25zLlxuXG5Gb3IgZWFjaCBmaW5kaW5n
-	IGNpdGUgYGZpbGU6bGluZWAsIGV4cGxhaW4gKndoeSogaXQgaXMgd3JvbmcgKG5vdCB3
-	aGF0IHRoZSBjb2RlIGRvZXMpLCBhbmQgcHJvcG9zZSBhIGNvbmNyZXRlIGZpeCB3aGVu
-	IG9uZSBpcyBvYnZpb3VzLiBCZSBjYWxpYnJhdGVkOiBpZiBhIGZpbmRpbmcgaXMgbm90
-	IGhpZ2gtY29uZmlkZW5jZSwgc2F5IHNvIG9yIHNraXAgaXQuIFZlcmlmeSBjbGFpbXMg
-	YWdhaW5zdCB0aGUgYWN0dWFsIGNvZGUgcmF0aGVyIHRoYW4gaW5mZXJyaW5nIGZyb20g
-	bmFtZXMuXG5cblNraXAgcHVyZSBzdHlsZSwgZm9ybWF0dGluZywgbmFtaW5nLCBhbmQg
-	YW55dGhpbmcgYSBsaW50ZXIgb3IgQ0kgYWxyZWFkeSBlbmZvcmNlcy5cblxuSWYgeW91
-	IGZpbmQgbm90aGluZyB3b3J0aCBmaXhpbmcsIHNheSBzbyBwbGFpbmx5LiIsInV1aWQi
-	OiI1MUYyMkJGOC00ODM0LTRBNTQtOTgxQS0yRERFMTkzNEIyQkYiLCJuYW1lIjoiRGVm
-	YXVsdCJ9XQ==
+	W3sibmFtZSI6IkRlZmF1bHQiLCJ0ZXh0IjoiUmV2aWV3IHRoZSBwZW5kaW5nIGNoYW5n
+	ZXMgaW4gdGhpcyByZXBvLiBGbGFnIGlzc3VlcyBhIGNhcmVmdWwgbWFpbnRhaW5lciB3
+	b3VsZCBibG9jayBvbiBiZWZvcmUgbWVyZ2UsIGluIHJvdWdobHkgdGhpcyBvcmRlcjpc
+	biAgMS4gQ29ycmVjdG5lc3Mg4oCUIGxvZ2ljIGVycm9ycywgYnJva2VuIGludmFyaWFu
+	dHMsIG1pc3NlZCBlZGdlIGNhc2VzLCBvZmYtYnktb25lLCByYWNlcywgbGlmZXRpbWVc
+	L21lbW9yeSBidWdzLCBlcnJvciBwYXRocyB0aGF0IHN3YWxsb3cgZmFpbHVyZXMuXG4g
+	IDIuIFNlY3VyaXR5IOKAlCBpbmplY3Rpb24sIGF1dGhuXC9hdXRoeiBtaXN0YWtlcywg
+	c2VjcmV0IGhhbmRsaW5nLCB1bnNhZmUgZGVzZXJpYWxpemF0aW9uLCB1bnNhZmUgZGVm
+	YXVsdHMsIFRPQ1RPVS5cbiAgMy4gUmVsaWFiaWxpdHkgJiBwZXJmb3JtYW5jZSDigJQg
+	YmxvY2tpbmcgdGhlIHdyb25nIHRocmVhZCwgdW5ib3VuZGVkIHJlc291cmNlIHVzZSwg
+	YWNjaWRlbnRhbCBPKE7CsiksIHJldHJpZXMgd2l0aG91dCBiYWNrb2ZmLCBzaWxlbnQg
+	ZmFpbHVyZSBwYXRocy5cbiAgNC4gQ29udHJhY3QgcmlzayDigJQgYmVoYXZpb3IgY2hh
+	bmdlcyBjYWxsZXJzIHJlbHkgb24sIHNpbGVudGx5IGNoYW5nZWQgZGVmYXVsdHMsIGJy
+	b2tlbiBiYWNrd2FyZCBjb21wYXRpYmlsaXR5LCBtaXNzaW5nIG1pZ3JhdGlvbnMuXG5c
+	bkZvciBlYWNoIGZpbmRpbmcgY2l0ZSBgZmlsZTpsaW5lYCwgZXhwbGFpbiAqd2h5KiBp
+	dCBpcyB3cm9uZyAobm90IHdoYXQgdGhlIGNvZGUgZG9lcyksIGFuZCBwcm9wb3NlIGEg
+	Y29uY3JldGUgZml4IHdoZW4gb25lIGlzIG9idmlvdXMuIEJlIGNhbGlicmF0ZWQ6IGlm
+	IGEgZmluZGluZyBpcyBub3QgaGlnaC1jb25maWRlbmNlLCBzYXkgc28gb3Igc2tpcCBp
+	dC4gVmVyaWZ5IGNsYWltcyBhZ2FpbnN0IHRoZSBhY3R1YWwgY29kZSByYXRoZXIgdGhh
+	biBpbmZlcnJpbmcgZnJvbSBuYW1lcy5cblxuU2tpcCBwdXJlIHN0eWxlLCBmb3JtYXR0
+	aW5nLCBuYW1pbmcsIGFuZCBhbnl0aGluZyBhIGxpbnRlciBvciBDSSBhbHJlYWR5IGVu
+	Zm9yY2VzLlxuXG5JZiB5b3UgZmluZCBub3RoaW5nIHdvcnRoIGZpeGluZywgc2F5IHNv
+	IHBsYWlubHkuIiwidXVpZCI6IjY5MjMzMDE2LTExMjEtNEM3My04RTA0LUNDRDY5RjFD
+	N0NDQyJ9XQ==
 	</data>
 	<key>CopySelection</key>
 	<false/>
@@ -1029,7 +1031,7 @@ Arrange Split Panes Evenly</string>
 				<real>0.018418096005916595</real>
 			</dict>
 			<key>Background Image Location</key>
-			<string>/Users/joesharp/Pictures/MischiefManaged-dark.jpg</string>
+			<string>/Users/Shared/iterm-backgrounds/MischiefManaged-dark.jpg</string>
 			<key>Background Image Mode</key>
 			<integer>2</integer>
 			<key>Badge Color</key>
@@ -1079,7 +1081,7 @@ Arrange Split Panes Evenly</string>
 			<key>Columns</key>
 			<integer>80</integer>
 			<key>Command</key>
-			<string>/usr/local/bin/neofetch</string>
+			<string></string>
 			<key>Cursor Color</key>
 			<dict>
 				<key>Blue Component</key>
@@ -1791,7 +1793,7 @@ Arrange Split Panes Evenly</string>
 			<key>Columns</key>
 			<integer>80</integer>
 			<key>Command</key>
-			<string>neofetch</string>
+			<string></string>
 			<key>Cursor Color</key>
 			<dict>
 				<key>Alpha Component</key>
@@ -2556,7 +2558,7 @@ Arrange Split Panes Evenly</string>
 				<real>0.21417403221130371</real>
 			</dict>
 			<key>Background Image Location</key>
-			<string>/Users/joesharp/Pictures/kali.png</string>
+			<string>/Users/Shared/iterm-backgrounds/kali.png</string>
 			<key>Background Image Mode</key>
 			<integer>2</integer>
 			<key>Badge Color</key>
@@ -2598,7 +2600,7 @@ Arrange Split Panes Evenly</string>
 			<key>Columns</key>
 			<integer>80</integer>
 			<key>Command</key>
-			<string>/usr/local/bin/neofetch</string>
+			<string></string>
 			<key>Cursor Color</key>
 			<dict>
 				<key>Alpha Component</key>
@@ -3137,7 +3139,7 @@ Arrange Split Panes Evenly</string>
 				<real>0.20355308219178081</real>
 			</dict>
 			<key>Background Image Location</key>
-			<string>/Users/joesharp/Pictures/circuit-boards-face.jpg</string>
+			<string>/Users/Shared/iterm-backgrounds/circuit-boards-face.jpg</string>
 			<key>Background Image Mode</key>
 			<integer>3</integer>
 			<key>Badge Color</key>
@@ -3177,7 +3179,7 @@ Arrange Split Panes Evenly</string>
 			<key>Columns</key>
 			<integer>80</integer>
 			<key>Command</key>
-			<string>/usr/local/bin/neofetch</string>
+			<string></string>
 			<key>Cursor Color</key>
 			<dict>
 				<key>Blue Component</key>
@@ -3770,7 +3772,7 @@ Arrange Split Panes Evenly</string>
 			<key>Columns</key>
 			<integer>80</integer>
 			<key>Command</key>
-			<string>/usr/local/bin/neofetch</string>
+			<string></string>
 			<key>Cursor Color</key>
 			<dict>
 				<key>Blue Component</key>
@@ -6795,34 +6797,35 @@ Arrange Split Panes Evenly</string>
 	<string>/-+\~_.</string>
 	<key>Workgroups</key>
 	<data>
-	W3sidW5pcXVlSWRlbnRpZmllciI6ImJ1aWx0aW4uY2xhdWRlQ29kZSIsIm5hbWUiOiJD
-	bGF1ZGUgQ29kZSIsInNlc3Npb25zIjpbeyJraW5kIjp7ImtpbmQiOiJyb290In0sInVu
-	aXF1ZUlkZW50aWZpZXIiOiJidWlsdGluLmNsYXVkZUNvZGUubWFpbiIsInVybFN0cmlu
-	ZyI6IiIsIm1vZGUiOiJyZWd1bGFyIiwiY29tbWFuZCI6IiIsInBlckZpbGVDb21tYW5k
-	IjoiIiwiZGlzcGxheU5hbWUiOiJDaGF0IiwidG9vbGJhckl0ZW1zIjpbeyJraW5kIjoi
+	W3sic2Vzc2lvbnMiOlt7InVybFN0cmluZyI6IiIsImtpbmQiOnsia2luZCI6InJvb3Qi
+	fSwibW9kZSI6InJlZ3VsYXIiLCJ1bmlxdWVJZGVudGlmaWVyIjoiYnVpbHRpbi5jbGF1
+	ZGVDb2RlLm1haW4iLCJjb21tYW5kIjoiIiwidG9vbGJhckl0ZW1zIjpbeyJraW5kIjoi
 	bW9kZVN3aXRjaGVyIn0seyJraW5kIjoiZ2l0U3RhdHVzIn0seyJraW5kIjoiYXV0b1Jl
-	cXVlc3RSZXZpZXdXaGVuSWRsZSJ9XX0seyJraW5kIjp7ImtpbmQiOiJwZWVyIn0sInVu
-	aXF1ZUlkZW50aWZpZXIiOiJidWlsdGluLmNsYXVkZUNvZGUuZGlmZiIsInVybFN0cmlu
-	ZyI6IiIsIm1vZGUiOiJkaWZmIiwicGFyZW50SUQiOiJidWlsdGluLmNsYXVkZUNvZGUu
-	bWFpbiIsImNvbW1hbmQiOiJnaXQgZGlmZnRvb2wgLXkgLXggdmltZGlmZiBcXChnaXRC
-	YXNlKSIsInBlckZpbGVDb21tYW5kIjoiZ2l0IGRpZmZ0b29sIC15IC14IHZpbWRpZmYg
-	XFwoZ2l0QmFzZSkgLS0gXFwoZmlsZSkiLCJkaXNwbGF5TmFtZSI6IkRpZmYiLCJ0b29s
-	YmFySXRlbXMiOlt7ImtpbmQiOiJtb2RlU3dpdGNoZXIifSx7ImtpbmQiOiJjaGFuZ2Vk
-	RmlsZVNlbGVjdG9yIn0seyJraW5kIjoiZ2l0QmFzZVNlbGVjdG9yIn0seyJmb3J3YXJk
-	U2hvcnRjdXQiOnsic2VyaWFsaXplZCI6IjB4ZjcwMy0weDM0MDAwMC0weDdjIn0sImtp
-	bmQiOiJuYXZpZ2F0aW9uIiwicmVsb2FkU2hvcnRjdXQiOnsic2VyaWFsaXplZCI6IjB4
-	NzItMHgxMDAwMDAtMHhmIn0sImJhY2tTaG9ydGN1dCI6eyJzZXJpYWxpemVkIjoiMHhm
-	NzAyLTB4MzQwMDAwLTB4N2IifX1dfSx7ImtpbmQiOnsia2luZCI6InBlZXIifSwidW5p
-	cXVlSWRlbnRpZmllciI6ImJ1aWx0aW4uY2xhdWRlQ29kZS5yZXZpZXciLCJ1cmxTdHJp
-	bmciOiIiLCJtb2RlIjoiY29kZVJldmlldyIsImNvbW1hbmQiOiJjbGF1ZGUgXFwoY29k
-	ZVJldmlld1Byb21wdCkgLS1hcHBlbmQtc3lzdGVtLXByb21wdC1maWxlICdcXChjb2Rl
-	UmV2aWV3U3lzdGVtUHJvbXB0RmlsZSknIC0tc2V0dGluZ3MgJ1xcKGl0ZXJtMi5hcHBC
-	dW5kbGVQYXRoKVwvQ29udGVudHNcL1Jlc291cmNlc1wvY29kZS1yZXZpZXctc2V0dGlu
-	Z3MudHh0JyIsInBhcmVudElEIjoiYnVpbHRpbi5jbGF1ZGVDb2RlLm1haW4iLCJwZXJG
-	aWxlQ29tbWFuZCI6IiIsImRpc3BsYXlOYW1lIjoiQ29kZSBSZXZpZXciLCJ0b29sYmFy
-	SXRlbXMiOlt7ImtpbmQiOiJtb2RlU3dpdGNoZXIifSx7ImtpbmQiOiJyZWxvYWQiLCJz
-	aG9ydGN1dCI6eyJzZXJpYWxpemVkIjoiMHg3Mi0weDEwMDAwMC0weGYifX0seyJraW5k
-	IjoiYXV0b1NlbmRDbGlwcGluZ3NXaGVuSWRsZSJ9XX1dfV0=
+	cXVlc3RSZXZpZXdXaGVuSWRsZSJ9XSwicGVyRmlsZUNvbW1hbmQiOiIiLCJkaXNwbGF5
+	TmFtZSI6IkNoYXQifSx7InVybFN0cmluZyI6IiIsInBhcmVudElEIjoiYnVpbHRpbi5j
+	bGF1ZGVDb2RlLm1haW4iLCJraW5kIjp7ImtpbmQiOiJwZWVyIn0sIm1vZGUiOiJkaWZm
+	IiwidW5pcXVlSWRlbnRpZmllciI6ImJ1aWx0aW4uY2xhdWRlQ29kZS5kaWZmIiwiY29t
+	bWFuZCI6ImdpdCBkaWZmdG9vbCAteSAteCB2aW1kaWZmIFxcKGdpdEJhc2UpIiwidG9v
+	bGJhckl0ZW1zIjpbeyJraW5kIjoibW9kZVN3aXRjaGVyIn0seyJraW5kIjoiY2hhbmdl
+	ZEZpbGVTZWxlY3RvciJ9LHsia2luZCI6ImdpdEJhc2VTZWxlY3RvciJ9LHsia2luZCI6
+	Im5hdmlnYXRpb24iLCJyZWxvYWRTaG9ydGN1dCI6eyJzZXJpYWxpemVkIjoiMHg3Mi0w
+	eDEwMDAwMC0weGYtMHgxIn0sImZvcndhcmRTaG9ydGN1dCI6eyJzZXJpYWxpemVkIjoi
+	MHhmNzAzLTB4MzQwMDAwLTB4N2MtMHgxIn0sImJhY2tTaG9ydGN1dCI6eyJzZXJpYWxp
+	emVkIjoiMHhmNzAyLTB4MzQwMDAwLTB4N2ItMHgxIn19XSwicGVyRmlsZUNvbW1hbmQi
+	OiJnaXQgZGlmZnRvb2wgLXkgLXggdmltZGlmZiBcXChnaXRCYXNlKSAtLSBcXChmaWxl
+	KSIsImRpc3BsYXlOYW1lIjoiRGlmZiJ9LHsidXJsU3RyaW5nIjoiIiwicGFyZW50SUQi
+	OiJidWlsdGluLmNsYXVkZUNvZGUubWFpbiIsImtpbmQiOnsia2luZCI6InBlZXIifSwi
+	bW9kZSI6ImNvZGVSZXZpZXciLCJ1bmlxdWVJZGVudGlmaWVyIjoiYnVpbHRpbi5jbGF1
+	ZGVDb2RlLnJldmlldyIsImNvbW1hbmQiOiJjbGF1ZGUgXFwoY29kZVJldmlld01vZGVs
+	RmxhZykgXFwoY29kZVJldmlld1Byb21wdCkgLS1hcHBlbmQtc3lzdGVtLXByb21wdC1m
+	aWxlICdcXChjb2RlUmV2aWV3U3lzdGVtUHJvbXB0RmlsZSknIC0tc2V0dGluZ3MgJ1xc
+	KGNvZGVSZXZpZXdTZXR0aW5nc0ZpbGUpJyIsInRvb2xiYXJJdGVtcyI6W3sia2luZCI6
+	Im1vZGVTd2l0Y2hlciJ9LHsia2luZCI6InJlbG9hZCIsInNob3J0Y3V0Ijp7InNlcmlh
+	bGl6ZWQiOiIweDcyLTB4MTAwMDAwLTB4Zi0weDEifX0seyJraW5kIjoiY29kZVJldmll
+	d01vZGVsU2VsZWN0b3IifSx7ImtpbmQiOiJhdXRvU2VuZENsaXBwaW5nc1doZW5JZGxl
+	In1dLCJwZXJGaWxlQ29tbWFuZCI6IiIsImRpc3BsYXlOYW1lIjoiQ29kZSBSZXZpZXci
+	fV0sInVuaXF1ZUlkZW50aWZpZXIiOiJidWlsdGluLmNsYXVkZUNvZGUiLCJuYW1lIjoi
+	Q2xhdWRlIENvZGUifV0=
 	</data>
 	<key>findMode_iTerm</key>
 	<integer>2</integer>
