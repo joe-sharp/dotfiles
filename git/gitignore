@@ -2,13 +2,11 @@
 *.envbak
 *.idea
 *.sublime-*
-.cursor*
 rspec_n_iteration.*
 rspec_n-*
 .swp
 gppr
 Gemfile.persona*
-config/initializers/jsharp_sidekiq_init_supress.rb
 .rdbgrc
 .rdbgrc*
 .irb*
@@ -21,8 +19,5 @@ config/initializers/jsharp_sidekiq_init_supress.rb
 .LSOverride
 .vscode
 # AI Tools
-.cursor
 .claude
 .agents
-
-tmp_code_*
