@@ -8,7 +8,7 @@ alias bench='/usr/bin/time -l'
 alias ding='afplay /System/Library/Sounds/Glass.aiff'
 alias gin='gein'
 alias gun='geun'
-alias rgnc='/opt/homebrew/bin/rg --no-config'
+alias rgnc='rg --no-config'
 function colordiff () { diff -u $@ | diff-so-fancy }
 function httpcat() { INPUT=$@ && curl https://http.cat/$INPUT.jpg | imgcat }
 function rubo() { if [ -f Gemfile ]; then bundle exec rubocop $@; else rubocop $@; fi }
