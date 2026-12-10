@@ -15,4 +15,7 @@ Gemfile.persona*
 *.DS_Store
 .AppleDouble
 .LSOverride
-
+.vscode
+# AI Tools
+.claude
+.agents

@@ -28,12 +28,14 @@ class RequireGem
   def require_gem(gem)
     dir = File.join(gem_dir, latest_version(gem), 'lib')
     $LOAD_PATH << dir
-    puts "Loaded #{dir}"
+    puts "Loaded #{dir}" if ENV['RC_DEBUG']
 
     require gem.to_s
-    puts "Required #{gem}"
-  rescue StandardError => e
-    puts e
+    puts "Required #{gem}" if ENV['RC_DEBUG']
+    true
+  rescue StandardError, LoadError => e
+    warn "require_gem: skipping #{gem} (#{e.message})"
+    false
   end
 end
 

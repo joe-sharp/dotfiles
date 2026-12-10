@@ -10,7 +10,7 @@ function brew_install {
 if [[ ! $OSTYPE == "darwin"* ]]; then
   echo 'Not installing anything via brew since it is Mac only...'
   exit 0
-elif eval "$(which brew &> /dev/null)"; then
+elif command -v brew &> /dev/null; then
   echo 'Not installing brew since it is already installed...'
 else
   echo 'Installing brew...'
@@ -19,11 +19,19 @@ else
   brew install coreutils
 fi
 
+# antigen has no command to look for, so check for the file zshrc loads
+if [ -f "$(brew --prefix)/share/antigen/antigen.zsh" ]; then
+  echo 'Already installed: antigen'
+else
+  echo 'Installing: antigen'
+  brew install antigen
+fi
+
 brew_install bat
 brew_install exercism
 brew_install fzf
 brew_install gh
-brew_install neofetch
+brew_install fastfetch
 brew_install ripgrep rg
 brew_install shfmt
 brew_install thefuck

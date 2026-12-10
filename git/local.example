@@ -1,0 +1,15 @@
+# Template for ~/.config/git/local on a work machine.
+# scripts/configure/git.sh creates it for you, or copy it and edit the email.
+
+# Work identity by default
+[user]
+	name = Joe Sharp
+	email = WORK_EMAIL
+
+# Personal repos keep the personal identity
+[includeIf "hasconfig:remote.*.url:git@github.com:joe-sharp/**"]
+	path = ~/.config/git/personal
+[includeIf "hasconfig:remote.*.url:https://github.com/joe-sharp/**"]
+	path = ~/.config/git/personal
+
+# Add any work-only settings or tool includes below

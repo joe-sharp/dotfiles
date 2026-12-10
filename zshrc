@@ -3,11 +3,12 @@ alias dog='less -FX'
 alias lll='exa -lhgH'
 alias w3m='w3m -sixel'
 alias www='w3m'
-alias arst='asdf'
+alias arst='mise'
 alias bench='/usr/bin/time -l'
-alias ding='echo -e "\a"'
+alias ding='afplay /System/Library/Sounds/Glass.aiff'
 alias gin='gein'
 alias gun='geun'
+alias rgnc='rg --no-config'
 function colordiff () { diff -u $@ | diff-so-fancy }
 function httpcat() { INPUT=$@ && curl https://http.cat/$INPUT.jpg | imgcat }
 function rubo() { if [ -f Gemfile ]; then bundle exec rubocop $@; else rubocop $@; fi }
@@ -62,7 +63,7 @@ export NVM_DIR="$HOME/.nvm"
 
 ### antigen (ZSH Plugin Manager) ###
 ANTIGEN_CACHE=$HOME/.antigen/init-0${TERM_PROGRAM}.zsh
-source "/usr/local/bin/antigen.zsh"
+source "${HOMEBREW_PREFIX:-$(brew --prefix)}/share/antigen/antigen.zsh"
 antigen use oh-my-zsh
 antigen bundle arialdomartini/oh-my-git
 antigen bundle git
@@ -72,7 +73,7 @@ antigen bundle colored-man-pages
 antigen bundle command-not-found
 antigen bundle man
 antigen bundle zsh-users/zsh-autosuggestions
-antigen bundle olets/zsh-abbr
+antigen bundle olets/zsh-abbr --branch=main
 antigen bundle MichaelAquilina/zsh-you-should-use
 antigen bundle zsh-users/zsh-syntax-highlighting
 if (( ${+TERM_PROGRAM} ));
@@ -88,8 +89,10 @@ antigen apply
 ### iTerm2 Shell Integrations ###
 test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
 
-### ASDF ###
-[ -f ~/.asdf/asdf.sh ] && source ~/.asdf/asdf.sh
+### mise ###
+command -v mise &> /dev/null && eval "$(mise activate zsh)"
+
+### Completions ###
 autoload -Uz compinit && compinit
 
 ### FZF ###
@@ -112,4 +115,4 @@ alias gp="git push -u origin HEAD"
 alias gcm='git checkout main || (print $fg_bold[red]This repository is still not using \"main\"!$reset_color && git checkout master)'
 
 ##### MOTD #####
-if [ "$(w -h | grep "^$(whoami) *s[^ ]* *-"|wc -l)" -eq "1" ]; then /usr/local/bin/neofetch; fi
+if [ "$(w -h | grep "^$(whoami) *s[^ ]* *-"|wc -l)" -eq "1" ]; then command -v fastfetch &> /dev/null && fastfetch; fi
