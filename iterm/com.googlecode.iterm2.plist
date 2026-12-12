@@ -1222,6 +1222,8 @@ Arrange Split Panes Evenly</string>
 			<false/>
 			<key>Shortcut</key>
 			<string></string>
+			<key>Show Rich Tab Content</key>
+			<true/>
 			<key>Show Status Bar</key>
 			<true/>
 			<key>Silence Bell</key>
@@ -1970,6 +1972,8 @@ Arrange Split Panes Evenly</string>
 			<false/>
 			<key>Shortcut</key>
 			<string></string>
+			<key>Show Rich Tab Content</key>
+			<true/>
 			<key>Show Status Bar</key>
 			<true/>
 			<key>Silence Bell</key>
@@ -4182,6 +4186,29 @@ Arrange Split Panes Evenly</string>
 			<integer>1</integer>
 			<key>Working Directory</key>
 			<string>/Users/joesharp</string>
+		</dict>
+		<dict>
+			<key>Command</key>
+			<string>/bin/bash --login</string>
+			<key>Custom Command</key>
+			<string>Browser</string>
+			<key>Default Bookmark</key>
+			<string>No</string>
+			<key>Guid</key>
+			<string>131973AA-4E97-4BF5-9327-3DEF467D9B44</string>
+			<key>Jobs to Ignore</key>
+			<array>
+				<string>rlogin</string>
+				<string>ssh</string>
+				<string>slogin</string>
+				<string>telnet</string>
+			</array>
+			<key>Name</key>
+			<string>Web Browser</string>
+			<key>Prompt Before Closing 2</key>
+			<false/>
+			<key>Tags</key>
+			<array/>
 		</dict>
 	</array>
 	<key>OpenArrangementAtStartup</key>
@@ -6824,8 +6851,14 @@ Arrange Split Panes Evenly</string>
 	bGl6ZWQiOiIweDcyLTB4MTAwMDAwLTB4Zi0weDEifX0seyJraW5kIjoiY29kZVJldmll
 	d01vZGVsU2VsZWN0b3IifSx7ImtpbmQiOiJhdXRvU2VuZENsaXBwaW5nc1doZW5JZGxl
 	In1dLCJwZXJGaWxlQ29tbWFuZCI6IiIsImRpc3BsYXlOYW1lIjoiQ29kZSBSZXZpZXci
-	fV0sInVuaXF1ZUlkZW50aWZpZXIiOiJidWlsdGluLmNsYXVkZUNvZGUiLCJuYW1lIjoi
-	Q2xhdWRlIENvZGUifV0=
+	fSx7ImNvbW1hbmQiOiIiLCJraW5kIjp7ImtpbmQiOiJwZWVyIn0sInBhcmVudElEIjoi
+	YnVpbHRpbi5jbGF1ZGVDb2RlLm1haW4iLCJ0b29sYmFySXRlbXMiOlt7ImtpbmQiOiJt
+	b2RlU3dpdGNoZXIifV0sInByb2ZpbGVHVUlEIjoiMTMxOTczQUEtNEU5Ny00QkY1LTkz
+	MjctM0RFRjQ2N0Q5QjQ0IiwicGVyRmlsZUNvbW1hbmQiOiIiLCJ1bmlxdWVJZGVudGlm
+	aWVyIjoiN0I1NENGNEQtNkJDOS00NEYzLUFEQkEtMkI5Qjg0OUJBMENCIiwibW9kZSI6
+	InJlZ3VsYXIiLCJ1cmxTdHJpbmciOiJcXCh1c2VyLmJyb3dzZXJVUkwpIiwiZGlzcGxh
+	eU5hbWUiOiJCcm93c2VyIn1dLCJ1bmlxdWVJZGVudGlmaWVyIjoiYnVpbHRpbi5jbGF1
+	ZGVDb2RlIiwibmFtZSI6IkNsYXVkZSBDb2RlIn1d
 	</data>
 	<key>findMode_iTerm</key>
 	<integer>2</integer>
