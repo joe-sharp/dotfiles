@@ -11,19 +11,28 @@ else
   echo 'Restart iTerm2 to load them.'
 fi
 
-FONT='Sauce Code Pro Nerd Font Complete.ttf'
-if [ -f "$HOME/Library/Fonts/$FONT" ]; then
-  echo "$FONT is already installed..."
-else
-  echo "Copying $FONT..."
-  mkdir -p ~/Library/Fonts
-  cp "$FONT" ~/Library/Fonts/
-fi
-
 # Looks a font up by name, the same way iTerm2 does
 function font_installed {
   [ "$(osascript -l JavaScript -e "ObjC.import('AppKit'); \$.NSFont.fontWithNameSize('$1', 12).isNil()")" = false ]
 }
+
+# Registers a font file with macOS for this user, which persists across logins.
+# A font copied into ~/Library/Fonts isn't always picked up on its own.
+function register_font {
+  osascript -l JavaScript -e "ObjC.import('CoreText'); \$.CTFontManagerRegisterFontsForURL(\$.NSURL.fileURLWithPath('$1'), \$.kCTFontManagerScopeUser, null)" > /dev/null
+}
+
+# The profiles' symbols (Non-ASCII font) use Sauce Code Pro Nerd Font
+FONT='Sauce Code Pro Nerd Font Complete.ttf'
+if font_installed 'SauceCodeProNerdFontComplete-Regular'; then
+  echo "$FONT is already installed..."
+else
+  echo "Installing $FONT..."
+  mkdir -p ~/Library/Fonts
+  [ -f "$HOME/Library/Fonts/$FONT" ] || cp "$FONT" ~/Library/Fonts/
+  register_font "$HOME/Library/Fonts/$FONT"
+  font_installed 'SauceCodeProNerdFontComplete-Regular' || echo "Couldn't install $FONT, open it in Font Book to install it"
+fi
 
 # All profiles use SF Mono, which can't be distributed with this repo, so it has
 # to be installed manually. iTerm2 uses Menlo until it is.
