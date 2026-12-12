@@ -4,7 +4,9 @@ function add_symlink {
   if [ -L "$HOME/$1" ]; then
     echo "$1 is already linked..."
   else
-    rsync --no-dirs --no-links "$HOME/$1" "$HOME/$1.bak" 2> /dev/null
+    if [ -e "$HOME/$1" ]; then
+      rsync --no-dirs --no-links "$HOME/$1" "$HOME/$1.bak" 2> /dev/null
+    fi
     ln -wvsf "$PWD/$2" "$HOME/$1"
   fi
 }

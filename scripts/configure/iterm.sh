@@ -16,6 +16,7 @@ if [ -f "$HOME/Library/Fonts/$FONT" ]; then
   echo "$FONT is already installed..."
 else
   echo "Copying $FONT..."
+  mkdir -p ~/Library/Fonts
   cp "$FONT" ~/Library/Fonts/
 fi
 
