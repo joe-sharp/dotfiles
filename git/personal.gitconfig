@@ -1,0 +1,5 @@
+# Personal identity. Linked to ~/.config/git/personal so a work machine's
+# ~/.config/git/local can switch back to it for personal repos.
+[user]
+	name = joe-sharp
+	email = joesharp13@gmail.com
