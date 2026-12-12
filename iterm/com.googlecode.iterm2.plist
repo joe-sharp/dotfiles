@@ -1223,7 +1223,7 @@ Arrange Split Panes Evenly</string>
 			<key>Shortcut</key>
 			<string></string>
 			<key>Show Rich Tab Content</key>
-			<true/>
+			<false/>
 			<key>Show Status Bar</key>
 			<true/>
 			<key>Silence Bell</key>
@@ -1987,7 +1987,7 @@ Arrange Split Panes Evenly</string>
 			<key>Shortcut</key>
 			<string></string>
 			<key>Show Rich Tab Content</key>
-			<true/>
+			<false/>
 			<key>Show Status Bar</key>
 			<true/>
 			<key>Silence Bell</key>
@@ -4210,6 +4210,8 @@ Arrange Split Panes Evenly</string>
 			<string>No</string>
 			<key>Guid</key>
 			<string>131973AA-4E97-4BF5-9327-3DEF467D9B44</string>
+			<key>Horizontal Spacing</key>
+			<real>1</real>
 			<key>Jobs to Ignore</key>
 			<array>
 				<string>rlogin</string>
@@ -4219,10 +4221,18 @@ Arrange Split Panes Evenly</string>
 			</array>
 			<key>Name</key>
 			<string>Web Browser</string>
+			<key>Non Ascii Font</key>
+			<string>SauceCodeProNerdFontComplete-Regular 26</string>
+			<key>Normal Font</key>
+			<string>SFMono-Regular 28</string>
 			<key>Prompt Before Closing 2</key>
 			<false/>
+			<key>Scrollback Lines</key>
+			<integer>1000</integer>
 			<key>Tags</key>
 			<array/>
+			<key>Vertical Spacing</key>
+			<real>1</real>
 		</dict>
 	</array>
 	<key>OpenArrangementAtStartup</key>
